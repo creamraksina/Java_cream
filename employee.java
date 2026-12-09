@@ -73,7 +73,8 @@ class Employee {
 
     // แสดงข้อมูลพนักงานออกหน้าจอ
     // เครื่องหมาย + ระหว่างข้อความกับตัวแปร คือการต่อสตริงเข้าด้วยกัน
-    public void displayInfo() {
+    public void displayInfo() 
+    {
         System.out.println("Name         : " + name);
         System.out.println("ID           : " + id);
         System.out.println("Qualification: " + qualification);
