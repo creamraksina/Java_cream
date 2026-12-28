@@ -16,7 +16,7 @@ public class EmployeeTest
         //ส่วนที่เพิ่มให้ 10 %
         System.out.println("Increasing employee salary by 10%."); // ประกาศออกมาว่านี้คือส่วนที่เพิ่มเงิน 10 %
         // set ค่า
-        employee1.setmounthlysalary(employee1.getmounthlysalary()*1.10);
+        employee1.setmounthlysalary(employee1.getmounthlysalary()*1.10); // 1.10 มาจากการบวกเพิ่ม 10%
         employee2.setmounthlysalary(employee2.getmounthlysalary()*1.10);
 
         //ส่วน Display ที่เพิ่มเงิน 10% แล้ว
